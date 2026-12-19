@@ -1,0 +1,65 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "name": "Human Computer Interaction",
+      "code": "CS401",
+      "instructor": "Dr. Salma Hassan",
+      "description": "Design and evaluation of user interfaces."
+    },
+    {
+      "id": 2,
+      "name": "Machine Learning",
+      "code": "AI301",
+      "instructor": "Dr. Omar Nabil",
+      "description": "Supervised and unsupervised learning."
+    },
+    {
+      "name": "cyper security",
+      "code": "it201",
+      "instructor": "Dr. Hagag",
+      "description": "",
+      "id": 3
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Prototype wireframes",
+      "description": "Create low-fi wireframes in Figma.",
+      "courseId": 1,
+      "dueDate": "2026-12-28",
+      "priority": "High",
+      "status": "In Progress",
+      "updatedAt": "2026-12-15T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Read chapter 3",
+      "description": "Supervised learning chapter.",
+      "courseId": 2,
+      "dueDate": "2026-12-22",
+      "priority": "Medium",
+      "status": "To Do",
+      "updatedAt": "2026-12-14T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Quiz 1 revision",
+      "description": "",
+      "courseId": 1,
+      "dueDate": "2026-12-10",
+      "priority": "Low",
+      "status": "Completed",
+      "updatedAt": "2026-12-10T09:00:00.000Z"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "name": "Student Name",
+    "email": "student@university.edu",
+    "university": "Cairo University",
+    "major": "Computer Science",
+    "theme": "light"
+  }
+}
